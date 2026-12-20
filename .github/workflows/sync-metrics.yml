@@ -1,0 +1,26 @@
+name: sync-metrics
+on:
+  schedule:
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/sync-metrics.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Sprawdzenie i commit
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then echo "Bez zmian"; exit 0; fi
+          TEST_PORT=4196 scripts/check.sh
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "chore: sync app versions"
+          git push origin HEAD:main

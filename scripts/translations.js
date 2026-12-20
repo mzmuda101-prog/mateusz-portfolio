@@ -5,6 +5,7 @@ window.PortfolioTranslations = {
     pageTitle: "Mateusz Zmuda | Narzędzia i aplikacje webowe",
     pageDescription:
       "Portfolio Mateusza Zmudy: trzy aplikacje PWA działające offline (kalkulator, edytor Worda, arkusze), Rust/WASM i lokalne modele AI w przeglądarce.",
+    imageAlt: "Zrzut ekranu strony głównej portfolio Mateusza Zmudy z prezentacją trzech aplikacji PWA",
     skipLink: "Przejdź do treści",
     brandAria: "Mateusz Zmuda, początek strony",
     navAria: "Główna nawigacja",
@@ -23,7 +24,7 @@ window.PortfolioTranslations = {
     heroSwitchAria: "Wybierz aplikację do podglądu",
     metric1: "produkcyjne aplikacje PWA, offline-first",
     metric2: "działają lokalnie, w przeglądarce",
-    metric3: "testów i skryptów testowych w trzech repozytoriach",
+    metric3: "plików testowych w trzech repozytoriach",
 
     projectsTitle: "Trzy aplikacje, trzy konkretne problemy",
     viewSwitchAria: "Widok aplikacji",
@@ -111,6 +112,7 @@ window.PortfolioTranslations = {
     pageTitle: "Mateusz Zmuda | Web tools and apps",
     pageDescription:
       "Mateusz Zmuda’s portfolio: three PWAs that work offline (calculator, Word editor, spreadsheets), with Rust/WASM and local AI models in the browser.",
+    imageAlt: "Screenshot of Mateusz Zmuda’s portfolio homepage showcasing three web apps",
     skipLink: "Skip to content",
     brandAria: "Mateusz Zmuda, top of the page",
     navAria: "Main navigation",
@@ -129,7 +131,7 @@ window.PortfolioTranslations = {
     heroSwitchAria: "Choose an app to preview",
     metric1: "production PWAs, offline-first",
     metric2: "running locally, in the browser",
-    metric3: "tests and test scripts across three repositories",
+    metric3: "test files across three repositories",
 
     projectsTitle: "Three apps, three concrete problems",
     viewSwitchAria: "App view",

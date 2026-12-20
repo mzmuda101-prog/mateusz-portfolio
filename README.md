@@ -20,7 +20,7 @@ To zwykły HTML, CSS i JavaScript: bez frameworka, bez kroku budowania i bez zap
 
 ```bash
 python3 -m http.server 8000     # potem otwórz http://127.0.0.1:8000/
-scripts/check.sh                # wymaga Node.js i Pythona 3
+scripts/check.sh                # wymaga Node.js, Pythona 3 i curl
 TEST_PORT=4200 scripts/check.sh # gdy port 4194 jest zajęty
 ```
 
@@ -35,6 +35,7 @@ TEST_PORT=4200 scripts/check.sh # gdy port 4194 jest zajęty
 | `scripts/translations.js` | teksty PL i EN |
 | `scripts/script.js` | język, podgląd zrzutów, powiększenie, magnetyczne przyciski |
 | `scripts/check.sh` | sprawdzenie przed publikacją |
+| `scripts/sync-metrics.mjs` | pobiera wersje aplikacji i liczbę testów z ich repozytoriów |
 | `assets/opt/` | zrzuty, ikony, `og-image.jpg` (podgląd linku, 1200×630) |
 | `assets/fonts/` | Cormorant Garamond i Manrope |
 | `docs/images/` | zrzut do tego README |
@@ -54,6 +55,10 @@ TEST_PORT=4200 scripts/check.sh # gdy port 4194 jest zajęty
    Zrzut z telefonu (780×1688) zapisz jako jeden plik `…-mobile.webp`.
 4. **Wersja plików:** po zmianie CSS, JS lub ikon podmień `?v=…` w całym `index.html` na nową, wszędzie taką samą.
 5. Uruchom `scripts/check.sh`.
+
+## Automatyczna synchronizacja wersji
+
+Wersje trzech aplikacji i liczba testów w `index.html` (elementy z `data-sync`) aktualizują się same. Codziennie o 4:00 UTC (albo ręcznie w zakładce Actions) GitHub Action uruchamia `scripts/sync-metrics.mjs`, które czyta pliki z gałęzi `main` trzech publicznych repozytoriów. Gdy coś się zmieniło, Action puszcza `scripts/check.sh` i dopiero wtedy commituje na `main`. Przeglądarka odwiedzającego nie pyta GitHuba o nic. Błąd pobrania lub nietypowa wersja przerywa skrypt bez zmiany plików. Podgląd bez zapisu: `node scripts/sync-metrics.mjs --dry-run`.
 
 ## Publikacja
 

@@ -157,6 +157,8 @@ document.querySelectorAll(".button-magnetic").forEach((button) => {
   button.addEventListener("pointermove", follow);
   button.addEventListener("pointerleave", release);
   button.addEventListener("pointercancel", release);
+  // Scrolling moves the page under a still cursor, so no pointer event releases the button.
+  window.addEventListener("scroll", () => { if (button.classList.contains("is-tracking")) release(); }, { passive: true });
 });
 
 // ---------- Navigation: current section, ?project= links ----------
