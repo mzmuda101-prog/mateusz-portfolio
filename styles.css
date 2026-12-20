@@ -413,8 +413,9 @@ html[lang="en"] .lang-switch::before {
   padding-right: 0;
 }
 
-/* Without JS the switch would do nothing. */
+/* Without JS these controls would do nothing. */
 html:not(.js) .viewer-switch,
+html:not(.js) .lang-switch,
 html:not(.js) #copy-email {
   display: none;
 }
