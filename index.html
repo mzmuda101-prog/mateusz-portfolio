@@ -2,322 +2,295 @@
 <html lang="pl">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mateusz Zmuda | Portfolio</title>
-    <meta
-      id="page-description"
-      name="description"
-      content="Portfolio Mateusza Zmudy: aplikacje webowe, narzędzia do Excela, projekty frontendowe i utility apps."
-      data-i18n-content="pageDescription"
-    />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title data-i18n="pageTitle">Mateusz Zmuda | Narzędzia i aplikacje webowe</title>
+    <meta name="description" content="Portfolio Mateusza Zmudy: trzy aplikacje PWA działające offline (kalkulator, edytor Worda, arkusze), Rust/WASM i lokalne modele AI w przeglądarce." data-i18n-content="pageDescription" />
     <meta name="theme-color" content="#f6f0e8" />
     <link rel="canonical" href="https://mateusz-portfolio-cyan.vercel.app/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Mateusz Zmuda" />
-    <meta property="og:title" content="Mateusz Zmuda | Portfolio" />
-    <meta
-      property="og:description"
-      content="Portfolio Mateusza Zmudy: aplikacje webowe, narzędzia do Excela, projekty frontendowe i utility apps."
-      data-i18n-content="pageDescription"
-    />
+    <meta property="og:locale" content="pl_PL" />
+    <meta property="og:locale:alternate" content="en_US" />
     <meta property="og:url" content="https://mateusz-portfolio-cyan.vercel.app/" />
-    <meta property="og:image" content="https://mateusz-portfolio-cyan.vercel.app/assets/opt/og-image.jpg" />
+    <meta property="og:title" content="Mateusz Zmuda | Narzędzia i aplikacje webowe" data-i18n-content="pageTitle" />
+    <meta property="og:description" content="Portfolio Mateusza Zmudy: trzy aplikacje PWA działające offline (kalkulator, edytor Worda, arkusze), Rust/WASM i lokalne modele AI w przeglądarce." data-i18n-content="pageDescription" />
+    <meta property="og:image" content="https://mateusz-portfolio-cyan.vercel.app/assets/opt/og-image.jpg?v=20261220a" />
+    <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Buduję narzędzia, których sam potrzebowałem." data-i18n-content="heroTitle" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" type="image/png" sizes="48x48" href="./assets/opt/favicon-48.png?v=3" />
-    <link rel="icon" type="image/png" sizes="192x192" href="./assets/opt/favicon-192.png?v=3" />
-    <link rel="apple-touch-icon" href="./assets/opt/apple-touch-icon.png?v=3" />
+    <meta name="twitter:title" content="Mateusz Zmuda | Narzędzia i aplikacje webowe" data-i18n-content="pageTitle" />
+    <meta name="twitter:description" content="Portfolio Mateusza Zmudy: trzy aplikacje PWA działające offline (kalkulator, edytor Worda, arkusze), Rust/WASM i lokalne modele AI w przeglądarce." data-i18n-content="pageDescription" />
+    <meta name="twitter:image" content="https://mateusz-portfolio-cyan.vercel.app/assets/opt/og-image.jpg?v=20261220a" />
+    <meta name="twitter:image:alt" content="Buduję narzędzia, których sam potrzebowałem." data-i18n-content="heroTitle" />
+    <link rel="icon" type="image/png" sizes="48x48" href="./assets/opt/favicon-48.png?v=20261220a" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./assets/opt/favicon-192.png?v=20261220a" />
+    <link rel="apple-touch-icon" href="./assets/opt/apple-touch-icon.png?v=20261220a" />
     <link rel="preload" href="./assets/fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="./assets/fonts/cormorant-garamond-latin-ext.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="./styles.css?v=20261120k" />
+    <link rel="stylesheet" href="./styles.css?v=20261220a" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Mateusz Zmuda",
+        "url": "https://mateusz-portfolio-cyan.vercel.app/",
+        "email": "mailto:m.mathew016@gmail.com",
+        "sameAs": ["https://github.com/mzmuda101-prog"],
+        "knowsAbout": ["JavaScript", "Rust", "WebAssembly", "Progressive Web Apps", "Playwright"]
+      }
+    </script>
+    <script defer src="./scripts/translations.js?v=20261220a"></script>
+    <script defer src="./scripts/script.js?v=20261220a"></script>
   </head>
   <body>
-    <div class="page-shell">
-      <header class="site-header">
-        <a class="brand" href="#top" aria-label="Mateusz Zmuda, przejdź na początek strony" id="brand-link" data-i18n-aria-label="brandAria"> <!-- przypomnienie dzialania mojej funkcji: data-hint-class-only="cursor-hint-blue-transparent" w '< >' i w styles.css odkomentowac klase '.cursor-hint-blue-transparent' -->
-          <img src="./assets/opt/mateusz-logo.webp" alt="Logo Mateusz Zmuda" width="44" height="44" />
-          <span>Mateusz Zmuda</span>
-        </a>
-        <div class="header-controls">
-          <nav class="site-nav" aria-label="Główna nawigacja" id="site-nav" data-i18n-aria-label="navAria">
-            <a href="#projects" data-nav="projects" data-i18n="nav.projects">Projekty</a>
-            <a href="#about" data-nav="about" data-i18n="nav.about">Profil</a>
-            <a href="#github" data-nav="github" data-i18n="nav.github">GitHub</a>
-            <a href="#contact" data-nav="contact" data-i18n="nav.contact">Kontakt</a>
-          </nav>
-          <div class="lang-switch" role="group" aria-label="Przełącznik języka" id="lang-switch" data-i18n-aria-label="langSwitchAria">
-            <button class="lang-button is-active" type="button" data-lang="pl" aria-pressed="true">PL</button>
-            <button class="lang-button" type="button" data-lang="en" aria-pressed="false">EN</button>
+    <a class="skip-link" href="#main" data-i18n="skipLink">Przejdź do treści</a>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Mateusz Zmuda, początek strony" data-i18n-aria-label="brandAria" translate="no">
+        <img src="./assets/opt/mateusz-logo.webp" alt="" width="44" height="44" />
+        <span>Mateusz Zmuda</span>
+      </a>
+      <nav class="site-nav" aria-label="Główna nawigacja" data-i18n-aria-label="navAria">
+        <a href="#projects" data-i18n="navProjects">Projekty</a>
+        <a href="#approach" data-i18n="navApproach">Jak pracuję</a>
+        <a href="#earlier" data-i18n="navEarlier">Wcześniejsze</a>
+        <a href="#contact" data-i18n="navContact">Kontakt</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Język strony" data-i18n-aria-label="langSwitchAria">
+        <button type="button" data-lang="pl" lang="pl" aria-label="Polski" aria-pressed="true">PL</button>
+        <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">Twórca narzędzi i aplikacji webowych</p>
+          <h1 data-i18n="heroTitle">Buduję narzędzia, których sam potrzebowałem.</h1>
+          <p class="hero-lead" data-i18n="heroLead">Kalkulator, edytor dokumentów Word i warsztat arkuszy: trzy duże aplikacje, które działają w przeglądarce, także offline. Łączę programowanie, własne pomysły i AI, a za architekturę, decyzje i testy odpowiadam sam.</p>
+          <div class="actions">
+            <a class="button button-primary button-magnetic" href="#projects"><span data-i18n="heroPrimaryCta">Zobacz projekty</span></a>
+            <a class="button button-secondary button-magnetic" href="https://github.com/mzmuda101-prog" target="_blank" rel="noopener"><span data-i18n="heroSecondaryCta">Profil na GitHubie</span></a>
           </div>
         </div>
-      </header>
-
-      <main id="top">
-        <section class="hero">
-          <div class="hero-copy">
-            <p class="eyebrow" data-hint="Głównie Frontend Developer, JavaScript, Firebase /| Buduję interaktywne aplikacje webowe i narzędzia do pracy z danymi" id="hero-eyebrow" data-i18n-hint="heroEyebrowHint"> <!-- '/|' robi za enter -->
-              <span id="hero-eyebrow-top" data-i18n="heroEyebrowTop">Portfolio / Web & utility projects.</span> <br><span id="hero-eyebrow-bottom" data-i18n="heroEyebrowBottom">Głównie Frontend Developer | JavaScript | Firebase</span>
-            </p>
-            <h1 data-hint-class="is-splash smaller" data-hint="najedź na karty po prawej stronie /| (te lekko przykryte)" id="hero-title" data-i18n-hint="heroTitleHint">
-              <span id="hero-title-main" data-i18n="heroTitleMain">Buduję strony i narzędzia, </span>
-              <span id="hero-title-accent" data-i18n="heroTitleAccent">które mają konkretną pracę do wykonania.</span>
-            </h1>
-            <p class="hero-lead" id="hero-lead" data-i18n="heroLead">
-              Tworzę projekty z pogranicza frontendu, danych i workflow:
-              aplikacje, np. do pracy z Excelem, interaktywne strony, marketplace'y
-              i eksperymenty z analizą kodu.
-            </p>
-            <div class="hero-actions">
-              <a class="button button-primary button-magnetic" href="#projects" id="hero-primary-cta">
-                <span data-i18n="heroPrimaryCta">Zobacz wybrane projekty</span>
-              </a
-              >
-              <a 
-              class="button button-secondary button-magnetic"
-                href="https://github.com/mzmuda101-prog"
-                target="_blank"
-                rel="noopener noreferrer"
-                id="hero-secondary-cta">
-                <span data-i18n="heroSecondaryCta">Otwórz GitHub</span>
-              </a>
-            </div>
-            <div class="hero-metrics">
-              <div>
-                <strong>5+</strong>
-                <span id="hero-metric-1" data-i18n="heroMetric1">projektów publicznych i showcase'ów</span>
-              </div>
-              <div>
-                <strong>3</strong>
-                <span id="hero-metric-2" data-i18n="heroMetric2">główne osie pracy: web, Excel, utility tools</span>
-              </div>
-              <div>
-                <strong>0</strong>
-                <span id="hero-metric-3" data-i18n="heroMetric3">plików wysyłanych na serwer: moje PWA działają lokalnie</span>
-              </div>
+        <div class="viewer" data-viewer>
+            <a class="viewer-frame" href="#documents-workbench-pwa">
+              <img class="is-active" src="./assets/opt/documents-workbench-wheel-1920.webp" srcset="./assets/opt/documents-workbench-wheel-1120.webp 1120w, ./assets/opt/documents-workbench-wheel-1920.webp 1920w" sizes="(max-width: 1100px) 94vw, 56vw" width="1920" height="1200" fetchpriority="high" decoding="async" alt="Documents Workbench: otwarty dokument, wstążka i koło poleceń z wybranymi punktorami" data-i18n-alt="docsAltWheel" />
+              <img src="./assets/opt/sheet-workbench-wheel-1920.webp" srcset="./assets/opt/sheet-workbench-wheel-1120.webp 1120w, ./assets/opt/sheet-workbench-wheel-1920.webp 1920w" sizes="(max-width: 1100px) 94vw, 56vw" width="1920" height="1200" loading="lazy" decoding="async" alt="Sheet Workbench: arkusz z polską formułą JEŻELI i otwarte koło poleceń" data-i18n-alt="sheetAltWheel" />
+              <img src="./assets/opt/smart-kalkulator-plots-1920.webp" srcset="./assets/opt/smart-kalkulator-plots-1120.webp 1120w, ./assets/opt/smart-kalkulator-plots-1920.webp 1920w" sizes="(max-width: 1100px) 94vw, 56vw" width="1920" height="1200" loading="lazy" decoding="async" alt="Smart Kalkulator: trzy wykresy 2D na jednym układzie, w tym okrąg zapisany równaniem uwikłanym" data-i18n-alt="calcAltPlots" />
+            </a>
+            <div class="viewer-switch" role="group" aria-label="Wybierz aplikację do podglądu" data-i18n-aria-label="heroSwitchAria">
+              <button type="button" aria-pressed="true" data-href="#documents-workbench-pwa" translate="no">Documents Workbench</button>
+              <button type="button" aria-pressed="false" data-href="#sheet-workbench-pwa" translate="no">Sheet Workbench</button>
+              <button type="button" aria-pressed="false" data-href="#smart-kalkulator-pwa" translate="no">Smart Kalkulator</button>
             </div>
           </div>
+        <ul class="metrics">
+          <li><strong>3</strong> <span data-i18n="metric1">produkcyjne aplikacje PWA, offline-first</span></li>
+          <li><strong translate="no">Rust/WASM + AI</strong> <span data-i18n="metric2">działają lokalnie, w przeglądarce</span></li>
+          <li><strong>700+</strong> <span data-i18n="metric3">testów i skryptów testowych w trzech repozytoriach</span></li>
+        </ul>
+      </section>
 
-          <div class="hero-stage">
-            <div class="hero-orb hero-orb-a"></div>
-            <div class="hero-orb hero-orb-b"></div>
-            <button
-              class="hero-panel hero-panel-main hero-panel-trigger hero-stage-button-1"
-              type="button"
-              aria-expanded="false"
-              aria-controls="hero-panel-main-content"
-            >
-              <p id="hero-panel-main-label" data-i18n="heroPanelMainLabel">Wybrane obszary</p>
-              <ul id="hero-panel-main-content">
-                <li id="hero-panel-main-item-1" data-i18n="heroPanelMain1">Frontend i UI z charakterem</li>
-                <li id="hero-panel-main-item-2" data-i18n="heroPanelMain2">Excel / workflow / dane</li>
-                <li id="hero-panel-main-item-3" data-i18n="heroPanelMain3">Narzędzia desktopowe i utility apps</li>
-              </ul>
-            </button>
-            <button
-              class="hero-panel hero-panel-side hero-panel-trigger hero-stage-button-2"
-              type="button"
-              aria-expanded="false"
-              aria-controls="hero-panel-side-content"
-            >
-              <span id="hero-panel-side-label" data-i18n="heroPanelSideLabel">Aktualnie rozwijane</span>
-              <strong id="hero-panel-side-title" data-i18n="heroPanelSideTitle">Documents Workbench PWA</strong>
-              <p id="hero-panel-side-content" data-i18n="heroPanelSideText">Edytor dokumentów Word (.docx) w przeglądarce, działa offline. Równolegle rozwijam Sheet Workbench PWA do plików Excel.</p>
-            </button>
-            <figure class="hero-shot">
-              <a href="https://documents-workbench-pwa.vercel.app/" target="_blank" rel="noopener noreferrer" data-hint=" przejdź do strony projektu" data-hint-class="smaller" id="hero-shot-link" data-i18n-hint="heroShotLinkHint">
-                <img
-                src="./assets/opt/documents-workbench-pwa.webp?v=20261120"
-                alt="Zrzut ekranu projektu Documents Workbench PWA"
-                data-i18n-alt="heroShotAlt"
-                width="1600"
-                height="913"
-                fetchpriority="high"
-              /></a>
-            </figure>
-          </div>
-        </section>
-
-        <section class="section intro-strip reveal">
-          <p id="intro-strip-text" data-i18n="introStrip">
-            Najchętniej buduję rzeczy użyteczne: od narzędzi do analizy i pracy
-            z danymi, po strony, które mają wyraźny styl i czytelny cel.
-          </p>
-        </section>
-
-        <section class="section projects-section reveal" id="projects">
-          <div class="section-heading">
-            <p class="eyebrow" id="projects-eyebrow" data-i18n="projectsEyebrow">Selected work</p>
-            <h2 id="projects-title" data-i18n="projectsTitle">Najmocniejsze projekty w jednym miejscu</h2>
-          </div>
-
-          <div class="project-layout">
-            <div class="project-list">
-              <div class="project-tabs" role="tablist" aria-label="Lista wyróżnionych projektów" data-i18n-aria-label="projectListAria">
-                <button
-                class="project-tab is-active"
-                type="button"
-                data-project="documents-workbench-pwa"
-                role="tab"
-                id="project-tab-documents-workbench-pwa"
-                aria-controls="project-spotlight"
-                aria-selected="true"
-                >
-                Documents Workbench PWA
-                </button>
-
-                <button
-                class="project-tab"
-                type="button"
-                data-project="excel-workbench-pwa"
-                role="tab"
-                id="project-tab-excel-workbench-pwa"
-                aria-controls="project-spotlight"
-                aria-selected="false"
-                tabindex="-1"
-                >
-                Sheet Workbench PWA
-                </button>
-
-                <button
-                class="project-tab"
-                type="button"
-                data-project="calc-pwa"
-                role="tab"
-                id="project-tab-calc-pwa"
-                aria-controls="project-spotlight"
-                aria-selected="false"
-                tabindex="-1"
-                >
-                Smart Kalkulator PWA
-                </button>
-              </div>
-              <a class="project-tab-info" href="#github" data-i18n="projectTabInfo">Pozostałe projekty w sekcji GitHub</a>
-            </div>
-
-            <article class="project-spotlight" id="project-spotlight" role="tabpanel" aria-labelledby="project-tab-documents-workbench-pwa">
-              <button class="project-visual" type="button" id="spotlight-zoom" data-hint="powiększ zrzut ekranu" data-hint-class="smaller" data-i18n-hint="spotlightZoomHint" data-i18n-aria-label="spotlightZoomAria" aria-label="Powiększ zrzut ekranu">
-                <img
-                  id="spotlight-image"
-                  src="./assets/opt/documents-workbench-pwa.webp?v=20261120"
-                  alt="Podgląd projektu"
-                  width="1600"
-                  height="913"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </button>
-              <div class="project-content">
-                <p class="project-kicker" id="spotlight-kicker">PWA / documents-tools</p>
-                <h3 id="spotlight-title">Documents Workbench PWA</h3>
-                <p id="spotlight-description">
-                  Offline-first aplikacja do przeglądania, edycji i analizy dokumentów Word (.docx) w przeglądarce.
-                </p>
-                <ul class="project-meta" id="spotlight-meta"></ul>
-                <div class="project-stack" id="spotlight-stack"></div>
-                <div class="project-actions" id="spotlight-actions"></div>
-              </div>
-            </article>
-          </div>
-        </section>
-
-        <section class="section about-section reveal" id="about">
-          <div class="section-heading">
-            <p class="eyebrow" id="about-eyebrow" data-i18n="aboutEyebrow">Profile</p>
-            <h2 id="about-title" data-i18n="aboutTitle">Jak podchodzę do budowania produktów</h2>
-          </div>
-
-          <div class="about-grid">
-            <div class="about-block">
-              <span>01</span>
-              <h3 id="about-block-1-title" data-i18n="about1Title">Realny problem na start</h3>
-              <p id="about-block-1-text" data-i18n="about1Text">Zaczynam od konkretnego przepływu pracy: co użytkownik ma zrobić szybciej, prościej albo czytelniej. Najbardziej lubię projekty, które porządkują dane i przyspieszają codzienną pracę.</p>
-            </div>
-            <div class="about-block">
-              <span>02</span>
-              <h3 id="about-block-2-title" data-i18n="about2Title">Frontend z klimatem</h3>
-              <p id="about-block-2-text" data-i18n="about2Text">Dopiero potem dobieram język wizualny: rytm sekcji, proporcje, ruch i typografię. Projekt ma mieć charakter, ale nie przeszkadzać w użyciu.</p>
-            </div>
-            <div class="about-block">
-              <span>03</span>
-              <h3 id="about-block-3-title" data-i18n="about3Title">Od pomysłu do wdrożenia</h3>
-              <p id="about-block-3-text" data-i18n="about3Text">Domykam całość: interfejs, logikę, eksport danych, integracje z chmurą i wersję online, którą da się przetestować i dalej rozwijać.</p>
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <h2 id="projects-title" data-i18n="projectsTitle">Trzy aplikacje, trzy konkretne problemy</h2>
+        <article class="case" id="smart-kalkulator-pwa" aria-labelledby="smart-kalkulator-pwa-title">
+          <div class="viewer" data-viewer>
+            <a class="viewer-frame viewer-zoom" href="./assets/opt/smart-kalkulator-plots-1920.webp">
+              <img class="is-active" src="./assets/opt/smart-kalkulator-plots-1920.webp" srcset="./assets/opt/smart-kalkulator-plots-1120.webp 1120w, ./assets/opt/smart-kalkulator-plots-1920.webp 1920w" sizes="(max-width: 1100px) 94vw, 56vw" width="1920" height="1200" loading="lazy" decoding="async" alt="Smart Kalkulator: trzy wykresy 2D na jednym układzie, w tym okrąg zapisany równaniem uwikłanym" data-i18n-alt="calcAltPlots" />
+              <img src="./assets/opt/smart-kalkulator-steps-1920.webp" srcset="./assets/opt/smart-kalkulator-steps-1120.webp 1120w, ./assets/opt/smart-kalkulator-steps-1920.webp 1920w" sizes="(max-width: 1100px) 94vw, 56vw" width="1920" height="1200" loading="lazy" decoding="async" alt="Smart Kalkulator: całka z x razy e do x rozwiązana przez części, krok po kroku" data-i18n-alt="calcAltSteps" />
+              <img src="./assets/opt/smart-kalkulator-mobile.webp" width="780" height="1688" loading="lazy" decoding="async" alt="Smart Kalkulator na telefonie: równanie kwadratowe z dwoma rozwiązaniami i klawiatura" data-i18n-alt="calcAltPhone" />
+              <svg class="zoom-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7" /></svg>
+            </a>
+            <div class="viewer-switch" role="group" aria-label="Widok aplikacji" data-i18n-aria-label="viewSwitchAria">
+              <button type="button" aria-pressed="true" data-href="./assets/opt/smart-kalkulator-plots-1920.webp" data-i18n="calcViewPlots">Wykresy</button>
+              <button type="button" aria-pressed="false" data-href="./assets/opt/smart-kalkulator-steps-1920.webp" data-i18n="calcViewSteps">Całka krok po kroku</button>
+              <button type="button" aria-pressed="false" data-href="./assets/opt/smart-kalkulator-mobile.webp" data-i18n="viewPhone">Telefon</button>
             </div>
           </div>
-        </section>
-
-        <section class="section github-section reveal" id="github">
-          <div class="section-heading">
-            <p class="eyebrow" id="github-eyebrow" data-i18n="githubEyebrow">GitHub</p>
-            <h2 id="github-title" data-i18n="githubTitle">Repozytoria publiczne pobierane na żywo z profilu</h2>
+          <div class="case-copy">
+            <div class="case-head">
+              <h3 id="smart-kalkulator-pwa-title" translate="no">Smart Kalkulator</h3>
+              <span class="version">v1.09.73</span>
+            </div>
+            <p class="case-problem" data-i18n="calcProblem">Kalkulator, który rozumie zwykłe zdania i pokazuje, skąd wziął się wynik.</p>
+            <ul class="case-points">
+              <li><strong data-i18n="calcPoint1Title">Liczy krok po kroku.</strong> <span data-i18n="calcPoint1Text">Równania, granice, pochodne, całki, macierze, równania różniczkowe i chemia redoks. Własny silnik algebry w przeglądarce, bez modelu językowego w chmurze.</span></li>
+              <li><strong data-i18n="calcPoint2Title">Czyta, pisze i rysuje wzory.</strong> <span data-i18n="calcPoint2Text">Edytor wzorów 2D, lokalny skaner zdjęć i PDF (Rust/WASM i modele ONNX) oraz wykresy jawne, uwikłane, parametryczne i biegunowe.</span></li>
+              <li><strong data-i18n="calcPoint3Title">Matematykę sprawdza drugi program.</strong> <span data-i18n="calcPoint3Text">W CI wyniki weryfikuje Python/SymPy, a obok działają 74 zestawy testów Node i 486 testów E2E (Playwright, w tym WebKit na macOS).</span></li>
+            </ul>
+            <p class="case-note" data-i18n="calcNote">Offline-first, bez telemetrii. Kursy walut, pogoda i trasy to opcjonalne zapytania na żywo.</p>
+            <ul class="tags" aria-label="Technologie" data-i18n-aria-label="tagsAria" translate="no">
+              <li>JavaScript</li>
+              <li>Rust/WASM</li>
+              <li>ONNX</li>
+              <li>Web Workers</li>
+              <li>SymPy</li>
+              <li>Playwright</li>
+            </ul>
+            <div class="actions">
+              <a class="button button-primary button-magnetic" href="https://kalkulator-by-matm0.vercel.app" target="_blank" rel="noopener"><span data-i18n="buttonLive">Otwórz aplikację</span></a>
+              <a class="button button-secondary" href="https://github.com/mzmuda101-prog/smart-kalkulator-pwa" target="_blank" rel="noopener"><span data-i18n="buttonRepo">Kod na GitHubie</span></a>
+            </div>
           </div>
+        </article>
 
-          <div class="github-toolbar">
-            <p>
-              <span id="github-profile-label" data-i18n="githubProfileLabel">Profil:</span>
-              <a
-                href="https://github.com/mzmuda101-prog"
-                target="_blank"
-                rel="noopener noreferrer"
-                >github.com/mzmuda101-prog</a
-              >
-            </p>
-            <span id="github-status">Ładowanie repozytoriów…</span>
+        <article class="case" id="documents-workbench-pwa" aria-labelledby="documents-workbench-pwa-title">
+          <div class="viewer" data-viewer>
+            <a class="viewer-frame viewer-zoom" href="./assets/opt/documents-workbench-wheel-1920.webp">
+              <img class="is-active" src="./assets/opt/documents-workbench-wheel-1920.webp" srcset="./assets/opt/documents-workbench-wheel-1120.webp 1120w, ./assets/opt/documents-workbench-wheel-1920.webp 1920w" sizes="(max-width: 1100px) 94vw, 56vw" width="1920" height="1200" loading="lazy" decoding="async" alt="Documents Workbench: otwarty dokument, wstążka i koło poleceń z wybranymi punktorami" data-i18n-alt="docsAltWheel" />
+              <img src="./assets/opt/documents-workbench-editor-1920.webp" srcset="./assets/opt/documents-workbench-editor-1120.webp 1120w, ./assets/opt/documents-workbench-editor-1920.webp 1920w" sizes="(max-width: 1100px) 94vw, 56vw" width="1920" height="1200" loading="lazy" decoding="async" alt="Documents Workbench: dokument ze spisem treści w trybie edycji" data-i18n-alt="docsAltEditor" />
+              <img src="./assets/opt/documents-workbench-mobile.webp" width="780" height="1688" loading="lazy" decoding="async" alt="Documents Workbench na telefonie: ten sam dokument w trybie czytania" data-i18n-alt="docsAltPhone" />
+              <svg class="zoom-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7" /></svg>
+            </a>
+            <div class="viewer-switch" role="group" aria-label="Widok aplikacji" data-i18n-aria-label="viewSwitchAria">
+              <button type="button" aria-pressed="true" data-href="./assets/opt/documents-workbench-wheel-1920.webp" data-i18n="viewWheel">Koło poleceń</button>
+              <button type="button" aria-pressed="false" data-href="./assets/opt/documents-workbench-editor-1920.webp" data-i18n="docsViewEditor">Edytor</button>
+              <button type="button" aria-pressed="false" data-href="./assets/opt/documents-workbench-mobile.webp" data-i18n="viewPhone">Telefon</button>
+            </div>
           </div>
-
-          <div class="repo-grid" id="repo-grid"></div>
-        </section>
-
-        <section class="section contact-section reveal" id="contact">
-          <p class="eyebrow" id="contact-eyebrow" data-i18n="contactEyebrow">Kontakt</p>
-          <div class="contact-email-row">
-            <p class="contact-email" data-hint="kliknij aby wysłać wiadomość na ten adres email" id="contact-email-heading" data-i18n-hint="contactEmailHint"><a href="mailto:m.mathew016@gmail.com">m.mathew016@gmail.com</a></p>
-            <button class="copy-email" type="button" id="copy-email" data-email="m.mathew016@gmail.com" data-i18n="copyEmail">Kopiuj adres</button>
+          <div class="case-copy">
+            <div class="case-head">
+              <h3 id="documents-workbench-pwa-title" translate="no">Documents Workbench</h3>
+              <span class="version">v1.02.04</span>
+            </div>
+            <p class="case-problem" data-i18n="docsProblem">Warsztat do plików Word w przeglądarce: tworzysz, czytasz i edytujesz .docx bez wysyłania ich na serwer.</p>
+            <ul class="case-points">
+              <li><strong data-i18n="docsPoint1Title">Pełna edycja.</strong> <span data-i18n="docsPoint1Text">Wstążka, śledzenie zmian i komentarze, a do tego koło poleceń 2.0, które zależy od miejsca kliknięcia. Na iPadzie otwierają je dwa palce.</span></li>
+              <li><strong data-i18n="docsPoint2Title">Z PDF i zdjęcia do dokumentu.</strong> <span data-i18n="docsPoint2Text">Import PDF zamienia wzory LaTeX na edytowalne równania Worda. OCR i skaner zdjęć działają na urządzeniu.</span></li>
+              <li><strong data-i18n="docsPoint3Title">Cięższa praca w Ruście.</strong> <span data-i18n="docsPoint3Text">Moduł Rust/WASM (ok. 4,4 tys. linii) obsługuje XML, porównywanie tekstu, ZIP i obraz. Zmian pilnują 173 skrypty testowe, walidacja OOXML oraz Playwright i WebKit w CI.</span></li>
+            </ul>
+            <p class="case-note" data-i18n="docsNote">Opcjonalne wyszukiwanie po znaczeniu (EmbeddingGemma 2 na WebGPU) też działa lokalnie: tekst nie opuszcza urządzenia.</p>
+            <ul class="tags" aria-label="Technologie" data-i18n-aria-label="tagsAria" translate="no">
+              <li>JavaScript</li>
+              <li>Rust/WASM</li>
+              <li>OOXML</li>
+              <li>WebGPU</li>
+              <li>OCR</li>
+              <li>Playwright</li>
+            </ul>
+            <div class="actions">
+              <a class="button button-primary button-magnetic" href="https://documents-workbench-pwa.vercel.app" target="_blank" rel="noopener"><span data-i18n="buttonLive">Otwórz aplikację</span></a>
+              <a class="button button-secondary" href="https://github.com/mzmuda101-prog/documents-workbench-pwa" target="_blank" rel="noopener"><span data-i18n="buttonRepo">Kod na GitHubie</span></a>
+            </div>
           </div>
-          <h2 id="contact-title" data-i18n="contactTitle">Otwarty na ciekawe projekty, współpracę i kolejne webowe <br> (i nie tylko...) wyzwania.</h2>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#projects" id="contact-primary-cta" data-i18n="contactPrimaryCta">Przejdź do projektów</a>
-            <a
-              class="button button-secondary"
-              href="https://github.com/mzmuda101-prog?tab=repositories"
-              target="_blank"
-              rel="noopener noreferrer"
-              id="contact-secondary-cta"
-              data-i18n="contactSecondaryCta"
-              >Zobacz wszystkie repo na GitHubie</a>
-              
-          </div>
-        </section>
-      </main>
-      <footer class="site-footer">
-        <p>© 2026 Mateusz Zmuda</p>
-        <a href="#top" data-i18n="footerTop">Wróć na górę</a>
-      </footer>
-    </div>
+        </article>
 
-    <dialog class="image-lightbox" id="image-lightbox" aria-labelledby="image-lightbox-caption">
-      <figure>
-        <img id="image-lightbox-img" alt="" />
-        <figcaption id="image-lightbox-caption"></figcaption>
-      </figure>
-      <button class="image-lightbox-close" type="button" id="image-lightbox-close" data-i18n-aria-label="lightboxCloseAria" aria-label="Zamknij podgląd">×</button>
+        <article class="case" id="sheet-workbench-pwa" aria-labelledby="sheet-workbench-pwa-title">
+          <div class="viewer" data-viewer>
+            <a class="viewer-frame viewer-zoom" href="./assets/opt/sheet-workbench-wheel-1920.webp">
+              <img class="is-active" src="./assets/opt/sheet-workbench-wheel-1920.webp" srcset="./assets/opt/sheet-workbench-wheel-1120.webp 1120w, ./assets/opt/sheet-workbench-wheel-1920.webp 1920w" sizes="(max-width: 1100px) 94vw, 56vw" width="1920" height="1200" loading="lazy" decoding="async" alt="Sheet Workbench: arkusz z polską formułą JEŻELI i otwarte koło poleceń" data-i18n-alt="sheetAltWheel" />
+              <img src="./assets/opt/sheet-workbench-editor-1920.webp" srcset="./assets/opt/sheet-workbench-editor-1120.webp 1120w, ./assets/opt/sheet-workbench-editor-1920.webp 1920w" sizes="(max-width: 1100px) 94vw, 56vw" width="1920" height="1200" loading="lazy" decoding="async" alt="Sheet Workbench: arkusz z obiegiem 120 zadań, statusami i podsumowaniem" data-i18n-alt="sheetAltEditor" />
+              <img src="./assets/opt/sheet-workbench-mobile.webp" width="780" height="1688" loading="lazy" decoding="async" alt="Sheet Workbench na telefonie: ten sam arkusz z wyszukiwarką i filtrem" data-i18n-alt="sheetAltPhone" />
+              <svg class="zoom-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7" /></svg>
+            </a>
+            <div class="viewer-switch" role="group" aria-label="Widok aplikacji" data-i18n-aria-label="viewSwitchAria">
+              <button type="button" aria-pressed="true" data-href="./assets/opt/sheet-workbench-wheel-1920.webp" data-i18n="viewWheel">Koło poleceń</button>
+              <button type="button" aria-pressed="false" data-href="./assets/opt/sheet-workbench-editor-1920.webp" data-i18n="sheetViewEditor">Arkusz</button>
+              <button type="button" aria-pressed="false" data-href="./assets/opt/sheet-workbench-mobile.webp" data-i18n="viewPhone">Telefon</button>
+            </div>
+          </div>
+          <div class="case-copy">
+            <div class="case-head">
+              <h3 id="sheet-workbench-pwa-title" translate="no">Sheet Workbench</h3>
+              <span class="version">v1.16.03</span>
+            </div>
+            <p class="case-problem" data-i18n="sheetProblem">Arkusze .xlsx z możliwościami Excela i szybkim filtrowaniem, bez wysyłania plików na serwer.</p>
+            <ul class="case-points">
+              <li><strong data-i18n="sheetPoint1Title">Własny silnik plików.</strong> <span data-i18n="sheetPoint1Text">Moduł sheet-core w Ruście/WASM (ok. 398 KB, zero zewnętrznych zależności) czyta i zapisuje .xlsx z zachowaniem formatowania.</span></li>
+              <li><strong data-i18n="sheetPoint2Title">Szybka praca na danych.</strong> <span data-i18n="sheetPoint2Text">Ok. 140 funkcji z nazwami po polsku i angielsku, wirtualizacja dużych tabel, koło poleceń 2.0 oraz raporty A4 i PDF.</span></li>
+              <li><strong data-i18n="sheetPoint3Title">Tryb „Wpisywanie”.</strong> <span data-i18n="sheetPoint3Text">Do przepisywania papierowych kartek: wykrywa literówki i dopasowuje wpis do właściwego klucza.</span></li>
+            </ul>
+            <p class="case-note" data-i18n="sheetNote">86 modułów JS sprawdzają tsc i Biome, a każda zmiana przechodzi 50-krokową bramkę CI.</p>
+            <ul class="tags" aria-label="Technologie" data-i18n-aria-label="tagsAria" translate="no">
+              <li>JavaScript</li>
+              <li>Rust/WASM</li>
+              <li>TypeScript (tsc)</li>
+              <li>Biome</li>
+              <li>esbuild</li>
+              <li>Playwright</li>
+            </ul>
+            <div class="actions">
+              <a class="button button-primary button-magnetic" href="https://sheet-workbench-pwa.vercel.app" target="_blank" rel="noopener"><span data-i18n="buttonLive">Otwórz aplikację</span></a>
+              <a class="button button-secondary" href="https://github.com/mzmuda101-prog/sheet-workbench-pwa" target="_blank" rel="noopener"><span data-i18n="buttonRepo">Kod na GitHubie</span></a>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="section" id="approach" aria-labelledby="approach-title">
+        <h2 id="approach-title" data-i18n="approachTitle">Jak pracuję</h2>
+        <div class="pillars">
+          <div>
+            <h3 data-i18n="approach1Title">Od realnego problemu do gotowego narzędzia</h3>
+            <p data-i18n="approach1Text">Każda z tych aplikacji zaczęła się od mojej własnej potrzeby. Dlatego działają lokalnie, offline i na tym urządzeniu, które akurat mam pod ręką.</p>
+          </div>
+          <div>
+            <h3 data-i18n="approach2Title">Programowanie i świadome użycie AI</h3>
+            <p data-i18n="approach2Text">AI pozwala mi szybciej sprawdzać pomysły i robić więcej iteracji. Architektura, kompromisy i decyzje o produkcie zostają po mojej stronie.</p>
+          </div>
+          <div>
+            <h3 data-i18n="approach3Title">Jakość sprawdzana automatycznie, nie na oko</h3>
+            <p data-i18n="approach3Text">Testy E2E w Chrome i WebKit, SymPy jako niezależny sprawdzian matematyki, statyczna kontrola typów i przegląd wyglądu przed każdym wdrożeniem.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="earlier" aria-labelledby="earlier-title">
+        <h2 id="earlier-title" data-i18n="earlierTitle">Wcześniejsze projekty</h2>
+        <ul class="earlier-list">
+          <li>
+            <h3 translate="no">Portal Ogłoszeniowy</h3>
+            <p data-i18n="earlierPortalText">Portal z ogłoszeniami: panel administratora, zdjęcia w chmurze i filtrowanie po kategoriach.</p>
+            <span class="earlier-year">2026</span>
+            <div class="earlier-links">
+              <a href="https://portal-ogloszeniowy.vercel.app" target="_blank" rel="noopener"><span data-i18n="linkLive">Demo</span><span class="visually-hidden">: Portal Ogłoszeniowy</span></a>
+              <a href="https://github.com/mzmuda101-prog/Portal-Ogloszeniowy" target="_blank" rel="noopener"><span data-i18n="linkRepo">Repozytorium</span><span class="visually-hidden">: Portal Ogłoszeniowy</span></a>
+            </div>
+          </li>
+          <li>
+            <h3 translate="no">Data Collector</h3>
+            <p data-i18n="earlierCollectorText">Formularz w animowanym interfejsie, który zapisuje zebrane dane do pliku Excel (.xlsx).</p>
+            <span class="earlier-year">2026</span>
+            <div class="earlier-links">
+              <a href="https://strona-6.vercel.app" target="_blank" rel="noopener"><span data-i18n="linkLive">Demo</span><span class="visually-hidden">: Data Collector</span></a>
+              <a href="https://github.com/mzmuda101-prog/Data-Collector-Excel-App" target="_blank" rel="noopener"><span data-i18n="linkRepo">Repozytorium</span><span class="visually-hidden">: Data Collector</span></a>
+            </div>
+          </li>
+          <li>
+            <h3 translate="no">Code Learning Analyzer</h3>
+            <p data-i18n="earlierAnalyzerText">Analizator jakości kodu w Pythonie dla osób uczących się programowania, z raportami PDF, Excel i HTML.</p>
+            <span class="earlier-year">2026</span>
+            <div class="earlier-links">
+              <a href="https://github.com/mzmuda101-prog/code-learning-analyzer" target="_blank" rel="noopener"><span data-i18n="linkRepo">Repozytorium</span><span class="visually-hidden">: Code Learning Analyzer</span></a>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section contact" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title" data-i18n="contactTitle">Masz projekt, ofertę albo pytanie? Napisz.</h2>
+        <div class="contact-row">
+          <a class="contact-email" href="mailto:m.mathew016@gmail.com" translate="no">m.mathew016@gmail.com</a>
+          <button class="button button-secondary" type="button" id="copy-email" data-email="m.mathew016@gmail.com" data-i18n="copyEmail">Kopiuj adres</button>
+        </div>
+        <a class="contact-github" href="https://github.com/mzmuda101-prog" target="_blank" rel="noopener" translate="no">github.com/mzmuda101-prog</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 <span translate="no">Mateusz Zmuda</span></p>
+      <a href="#top" data-i18n="footerTop">Wróć na górę</a>
+    </footer>
+
+    <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-caption">
+      <button class="lightbox-close" type="button" aria-label="Zamknij podgląd" data-i18n-aria-label="lightboxClose">×</button>
+      <div class="lightbox-scroll"><img alt="" /></div>
+      <p id="lightbox-caption"></p>
     </dialog>
 
-    <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-    <div class="cursor-hint" id="cursor-hint" aria-hidden="true">
-      <div class="cursor-hint-scaler"> <!-- tu dodalem dodatkowego diva i klase na pozniej -->
-        <span id="cursor-hint-text" data-i18n="clickHint">Kliknij aby odkryć</span>
-      </div>
-    </div>
-    
-    <script defer src="./scripts/translations.js?v=20261120k"></script>
-    <script defer src="./scripts/portfolio-data.js?v=20261120k"></script>
-    <script defer src="./scripts/language.js?v=20261120k"></script>
-    <script defer src="./scripts/cursor-hint.js?v=20261120k"></script>
-    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/color-thief/2.3.2/color-thief.umd.js"></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
-    <script defer src="./scripts/script.js?v=20261120k"></script>
+    <div class="toast" id="toast" role="status"></div>
   </body>
-
 </html>
