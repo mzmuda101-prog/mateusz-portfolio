@@ -19,7 +19,7 @@ const TEST_NAME = /(test|playwright|oracle|suite|smoke|e2e|spec)/i;
 // Plik testowy = skrypt (js/mjs/cjs/py/sh) w katalogu test/tests/e2e albo z nazwą zawierającą test, playwright, oracle itp.
 export const isTestFile = (path) =>
   SCRIPT_EXT.test(path) && !SKIP_DIR.test(path) && (TEST_DIR.test(path) || TEST_NAME.test(path.split("/").pop()));
-export const floorHundred = (n) => `${Math.floor(n / 100) * 100}+`;
+export const floorFifty = (n) => `${Math.floor(n / 50) * 50}+`;
 
 async function get(url, json) {
   const headers = { "User-Agent": "portfolio-sync-metrics" };
@@ -41,7 +41,7 @@ async function collect() {
     if (tree.truncated || !Array.isArray(tree.tree)) throw new Error(`${repo}: niepełna lista plików`);
     tests += tree.tree.filter((e) => e.type === "blob" && isTestFile(e.path)).length;
   }
-  if (!(tests >= 100)) throw new Error(`podejrzanie mało testów: ${tests}`);
+  if (!(tests >= 50)) throw new Error(`podejrzanie mało testów: ${tests}`);
   return { versions, tests };
 }
 
@@ -55,7 +55,7 @@ function setAnchor(html, key, value) {
 async function main() {
   const dryRun = process.argv.includes("--dry-run");
   const { versions, tests } = await collect();
-  const label = floorHundred(tests);
+  const label = floorFifty(tests);
   let html = readFileSync("index.html", "utf8");
   const before = html;
   for (const [repo, v] of Object.entries(versions)) html = setAnchor(html, `version:${repo}`, v);

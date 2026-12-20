@@ -24,7 +24,7 @@ window.PortfolioTranslations = {
     heroSwitchAria: "Wybierz aplikację do podglądu",
     metric1: "produkcyjne aplikacje PWA, offline-first",
     metric2: "działają lokalnie, w przeglądarce",
-    metric3: "testów i skryptów testowych w trzech repozytoriach",
+    metric3: "plików testowych w trzech repozytoriach",
 
     projectsTitle: "Trzy aplikacje, trzy konkretne problemy",
     viewSwitchAria: "Widok aplikacji",
@@ -131,7 +131,7 @@ window.PortfolioTranslations = {
     heroSwitchAria: "Choose an app to preview",
     metric1: "production PWAs, offline-first",
     metric2: "running locally, in the browser",
-    metric3: "tests and test scripts across three repositories",
+    metric3: "test files across three repositories",
 
     projectsTitle: "Three apps, three concrete problems",
     viewSwitchAria: "App view",
