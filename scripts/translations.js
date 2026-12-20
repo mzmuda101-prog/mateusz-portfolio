@@ -5,6 +5,7 @@ window.PortfolioTranslations = {
     pageTitle: "Mateusz Zmuda | Narzędzia i aplikacje webowe",
     pageDescription:
       "Portfolio Mateusza Zmudy: trzy aplikacje PWA działające offline (kalkulator, edytor Worda, arkusze), Rust/WASM i lokalne modele AI w przeglądarce.",
+    imageAlt: "Zrzut ekranu strony głównej portfolio Mateusza Zmudy z prezentacją trzech aplikacji PWA",
     skipLink: "Przejdź do treści",
     brandAria: "Mateusz Zmuda, początek strony",
     navAria: "Główna nawigacja",
@@ -111,6 +112,7 @@ window.PortfolioTranslations = {
     pageTitle: "Mateusz Zmuda | Web tools and apps",
     pageDescription:
       "Mateusz Zmuda’s portfolio: three PWAs that work offline (calculator, Word editor, spreadsheets), with Rust/WASM and local AI models in the browser.",
+    imageAlt: "Screenshot of Mateusz Zmuda’s portfolio homepage showcasing three web apps",
     skipLink: "Skip to content",
     brandAria: "Mateusz Zmuda, top of the page",
     navAria: "Main navigation",

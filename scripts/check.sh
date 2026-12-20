@@ -5,7 +5,14 @@ cd "$(dirname "$0")/.."
 PORT="${TEST_PORT:-4194}"
 
 echo "1/4 Składnia JS"
-for file in scripts/*.js; do node --check "$file"; done
+for file in scripts/*.js scripts/*.mjs; do node --check "$file"; done
+node --input-type=module -e '
+import assert from "node:assert/strict";
+import { isTestFile, floorHundred } from "./scripts/sync-metrics.mjs";
+assert(isTestFile("scripts/a-playwright.js") && isTestFile("test/e2e/x.js") && isTestFile("test/y.mjs"));
+assert(!isTestFile("test/fixtures/z.js") && !isTestFile("scripts/build.mjs") && !isTestFile("vendor/test.js"));
+assert.equal(floorHundred(799), "700+"); assert.equal(floorHundred(800), "800+");
+'
 
 echo "2/4 Pozostałości po starej wersji"
 if grep -niE 'cursor-hint|lenis|color-?thief|firebase|api\.github\.com|raw\.githubusercontent|google\.com/s2' index.html styles.css scripts/*.js; then
